@@ -1,6 +1,9 @@
 # Ryoku CLI Changelog
 
 ## Unreleased
+- `ryoku doctor` checks for all three Material Symbols cuts the styles draw
+  with (Rounded, Sharp, Outlined), not only Rounded, so a missing Sharp no
+  longer passes while Lithic shows icon names instead of icons.
 - **`ryoku secureboot state`** prints Secure Boot's state as JSON without asking
   for a password, for Ryoku Hub.
 - **`ryoku doctor` finishes in about a third of the time**, checks every repair
