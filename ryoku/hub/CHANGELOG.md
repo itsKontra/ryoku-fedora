@@ -1,6 +1,9 @@
 # Changelog: ryoku/hub/
 
 ## Unreleased
+- **Screen capture's folder fields show the default as `~/Pictures/Screenshots`**
+  and `~/Videos/Recordings`. The full path ran past the field's edge in the
+  wider styles.
 - **About › This computer › Secure Boot** shows whether the firmware enforces
   Secure Boot. Turning it on signs the boot files and adds this machine's keys,
   then offers a restart into the firmware settings to switch it on there.

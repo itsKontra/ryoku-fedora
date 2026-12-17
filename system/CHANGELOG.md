@@ -1,6 +1,10 @@
 # Changelog: system/
 
 ## Unreleased
+- **Lithic shows icons on Fedora.** The Fedora extras installed only the
+  Rounded cut of Material Symbols, so Lithic, which draws with Sharp, showed
+  each icon as its name (`wifi_off`). Sharp and Outlined now ship beside it,
+  pinned to the same commit (`fedora/system/extras/ryoku-install-extra`).
 - **The power-policy handover skips the install chroot.** The package guard,
   the scheduled cutover and both pacman hooks retried against the live ISO's
   logind and failed after several seconds on every install; inside a chroot
